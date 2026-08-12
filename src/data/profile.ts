@@ -1,0 +1,21 @@
+export const PROFILE = {
+  name: "Bhavish R",
+  role: "Computer Science Engineer",
+  tagline: "Building Intelligent Digital Experiences.",
+  bio: "Computer Science undergraduate focused on software engineering, AI/ML, full-stack development, mobile applications, and problem solving.",
+  highlights: ["C++", "Flutter", "React", "Firebase", "RAG", "LangChain", "AI/ML", "Full-Stack Web Development"],
+  cgpa: "9.80",
+  institution: "BMS Institute of Technology and Management",
+  degree: "B.E. in Computer Science & Engineering",
+  leetCodeSolved: "300+",
+  leetCodeBadges: 2,
+  hackathonPodiums: "2 Podiums",
+  location: "Bengaluru, India",
+  email: "bhavishbhavishr@gmail.com",
+  phone: "9538877995",
+  socials: {
+    github: "https://github.com/Bhavish-gowda/",
+    linkedin: "https://www.linkedin.com/in/bhavish-r-a8119332a/",
+    leetcode: "https://leetcode.com/u/BHSVISH/",
+  },
+};
